@@ -1,0 +1,4 @@
+DROP TABLE IF EXISTS digest_messages;
+DROP TABLE IF EXISTS digests;
+DROP TABLE IF EXISTS messages;
+DROP TABLE IF EXISTS chats;
